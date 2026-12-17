@@ -1,3 +1,6 @@
+// THE ECLIPSE IS A DOOR — sundial-market stealth: ride the moving eclipse
+// lane, priced WAIT, steal the $720 Sun Coin unseen. Entrypoint authored
+// for this entry; dossier caps below are the stealth bounty's own.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
